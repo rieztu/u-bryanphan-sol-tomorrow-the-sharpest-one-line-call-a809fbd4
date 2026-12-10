@@ -47,11 +47,10 @@ if target <= trigger:
     target = trigger + 1
 
 line = (
-    f"SOL menutup hari Jumat, 11 Desember 2026 di harga ${target}, "
-    f"karena diskon ketakutan-kuantum yang memudar dan penembusan di "
-    f"atas ${trigger} memaksa short menutup posisi ke dalam klaster "
-    f"likuidasi, dan call ini gugur bila penutupan harian di bawah "
-    f"${invalid}."
+    f"SOL closes Friday, December 11, 2026 at ${target} as the "
+    f"quantum-scare discount unwinds and a break above ${trigger} "
+    f"forces shorts to cover into the liquidation cluster, and the "
+    f"call is dead on a daily close below ${invalid}."
 )
 print(f"spot: ${s:.2f}")
 print(line)
